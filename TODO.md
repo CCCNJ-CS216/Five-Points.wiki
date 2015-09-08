@@ -6,3 +6,4 @@ Leave your names and github names here so I can team yall up
 
 FriskyJacket - Jason Dawson
 * nmatias2 - Nancy Matias
+* maceyd01 - Danielle
