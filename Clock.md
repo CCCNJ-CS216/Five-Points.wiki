@@ -1,1 +1,1 @@
-Class run by controller.
+Class feeds information to controller.
