@@ -1,1 +1,1 @@
-Class run by controller.
+Class contacted by controller.
