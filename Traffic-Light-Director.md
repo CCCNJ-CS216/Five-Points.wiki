@@ -1,1 +1,1 @@
-The Director class for the individual Traffic lights.  Follows a preset algorithm and tells the individual traffic light to switch between red, green, and yellow. Added by Jason Dawson, Nancy Matias, and Reno Levari
+The Director class for the individual Traffic lights.  Follows a preset algorithm based on time and tells the individual traffic lights to switch between red, green, and yellow. Added by Jason Dawson, Nancy Matias, and Reno Levari
