@@ -1,1 +1,1 @@
-Class contacted by controller.
+Class contacted by controller.  Owned by Anthony and Nate.
