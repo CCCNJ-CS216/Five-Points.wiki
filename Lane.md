@@ -1,1 +1,0 @@
-Class contacted by controller.  Owned by Anthony and Nate.
