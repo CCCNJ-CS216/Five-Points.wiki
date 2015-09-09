@@ -1,5 +1,5 @@
-# **Controller class  **
-Owner:  Anthony and Nate 
+## Controller class
+### Owner:  Anthony and Nate 
                                    [sbw revised 9/9 am for Actor O-O model]
 
 Responsibilities:  Kick-off method starts the simulation; controls main "loop"
