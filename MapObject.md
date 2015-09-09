@@ -1,4 +1,4 @@
-# Class Name
+# MapObject
 **owner:** Nate / Anthony
 ### Responsibilities 
 * Hold coordinates and a type
