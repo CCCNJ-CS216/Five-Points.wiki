@@ -1,3 +1,10 @@
-* **Position** of a car (current & recent) is stored into a collection. 
+# Car
+**owner:** Joe-Moejoe (Joseph Marrongelli)
+### Responsibilities 
 
-Joe-Moejoe (Joseph Marrongelli)
+### Collaborators
+
+### Principal Attributes 
+* Position
+### Required Methods 
+* .toString()
