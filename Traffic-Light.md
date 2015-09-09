@@ -16,4 +16,6 @@ Methods
 
 {Simple get and set pair for accessing the classes variable}
 
+The future: When we move from a single road to multiple roads intersecting lights will have to account for going in different direction than straight forward.  At that point more variable will be added or different classes will be uses to account for the different lights.
+
 Added by Jason Dawson
