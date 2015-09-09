@@ -14,6 +14,7 @@ Instance Variables
 Methods
 
 {public Get IsGreen
+
  public Set IsGreen}
 
 {Simple get and set pair for accessing the classes variable}
