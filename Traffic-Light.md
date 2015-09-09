@@ -2,7 +2,7 @@ Its Green. Unless its red. Or maybe yellow. Added Jason Dawson
 * "Automatically operated light" 
 * Controls traffic at road conjunctions. Added by Nancy
 
-//this is a basic traffic light for a single two way street.  I guess they need to stop for those accursed //pedestrians.
+//this is a basic traffic light for a single two way street.  I guess they need to stop for those accursed pedestrians.//
 Class {trafficLight}
 
 Instance Variables
