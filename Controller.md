@@ -15,7 +15,7 @@
 
 
 ### Principal Attributes:
-       a List of "actors" instantiated  [this List traversed at every "tick" as actorObj.act(tick) ]
+a List of "actors" instantiated  [this List traversed at every "tick" as actorObj.act(tick) ]
 
 ### Methods required
 * .start()
