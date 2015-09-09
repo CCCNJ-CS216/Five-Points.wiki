@@ -2,12 +2,14 @@
 Owner:  Anthony and Nate 
                                    [sbw revised 9/9 am for Actor O-O model]
 
-### Responsibilities:  Kick-off method starts the simulation; controls main "loop"
+### Responsibilities:  
+     * Kick-off method starts the simulation; controls main "loop"
 
-     1. Instantiate objects passing references to constructors as needed
+     * 1. Instantiate objects passing appopriate references to constructors as needed for messaging
+     *    maintain List of all Actors created
 
-     Loop for simulation: (maintain "tick" count)
-     2.  initiate calls to act methods.  
+     * Loop for simulation: (maintain "tick" count)
+     * 2.  initiate calls to act() method of each Actor object in List  
 
 ### Collaborators:  
      [begin to list classes of objects and how they will message with controller]
