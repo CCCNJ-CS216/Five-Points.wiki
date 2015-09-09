@@ -1,4 +1,14 @@
-Lane is essentially queue. It will determine how many cars are in the lane and which car will be going first when the light turns green.
+class Lane
+owner: Reno Levari
+
+Responsibilities:  maintain "list" (possibly a Queue) of Car objects traversing a lane on a segment of a road, going in one direction.   
+
+Collaborators:  
+   TBD.  Possibly, the lane object acts() to return next car to exit from lane segment.  Alternatively, "next" lane segment acts to "pull" a car from "feeder" segment.  OR, perhaps a Traffic Lite pulls and feeds cars to apropriate segments...
+
+Attributes:
+  -- Lane is probably maintains a Queue. [dequeue() feeds next car ... when the light turns green]
+  -- count of cars in the lane 
+   ?? info on prior lane(s) that feed, next lane(s)
 
 
-Added by Reno Levari
