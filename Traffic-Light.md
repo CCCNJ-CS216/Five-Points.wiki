@@ -15,4 +15,5 @@ Methods
 {Get, Set}
 
 {Simple get and set pair for accessing the classes variable}
+
 Added by Jason Dawson
