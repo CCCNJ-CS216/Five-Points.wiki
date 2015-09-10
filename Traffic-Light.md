@@ -4,8 +4,6 @@
 owner: Jason / Reno / Nancy
 ## Responsibilities
 
-* "Automatically operated light" 
-* Controls traffic at road conjunctions. Added by Nancy
 * Stores the current status of the traffic light. If its green red or yellow. Which light is green, red, or yellow Added by Jason Dawson 9/10/2015
 
 ## Collaborators
