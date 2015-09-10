@@ -6,6 +6,7 @@ owner: Jason / Reno / Nancy
 
 * "Automatically operated light" 
 * Controls traffic at road conjunctions. Added by Nancy
+* Stores the current status of the traffic light. If its green red or yellow. Which light is green, red, or yellow Added by Jason Dawson 9/10/2015
 
 ## Collaborators
 
@@ -18,4 +19,4 @@ Required Methods
 
 The future: When we move from a single road to multiple roads intersecting lights will have to account for going in different direction than straight forward.  At that point more variable and/or classes will be used to account for the different lights.
 
-Added by Jason Dawson
+Page reformatted by Jason Dawson 9/10/2015
