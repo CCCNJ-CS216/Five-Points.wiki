@@ -8,7 +8,7 @@ owner: Jason / Reno / Nancy
 
 ## Collaborators
 
-*Controller Class
+* Controller Class
 
 ### Principal Attributes
 
