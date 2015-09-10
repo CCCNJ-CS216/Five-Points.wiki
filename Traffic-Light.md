@@ -8,6 +8,8 @@ owner: Jason / Reno / Nancy
 
 ## Collaborators
 
+*Controller Class
+
 ### Principal Attributes
 
 ### Required Methods
