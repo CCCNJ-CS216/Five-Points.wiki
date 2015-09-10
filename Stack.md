@@ -1,5 +1,8 @@
 # Class Stack
 
+## class stack owner:
+Josue Gomez
+
 ### Collaborators 
 
 * A car object will be needed as an element of the collection.
