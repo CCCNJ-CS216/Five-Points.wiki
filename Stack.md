@@ -10,6 +10,7 @@
 ### Responsibilities
 
 * The Stack class will have two main operations: push and pop. 
+* These two functions will control the elements that will be added or removed from the list of objects.
 * The Stack class will also return the number of cars in the collection.
 
 ### Attributes 
