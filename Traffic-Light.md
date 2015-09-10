@@ -15,6 +15,7 @@ Owners: Jason / Reno / Nancy
 ### Principal Attributes
 
 * Int 1 = Green, Int 2 = Yellow, Int 3 = Red
+* Int cycleTime;
 
 ### Required Methods 
  
