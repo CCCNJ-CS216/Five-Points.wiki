@@ -14,4 +14,4 @@
 
 ### Required Methods 
 * .toString()
-* .Act()
+* .Act(int Tick)
