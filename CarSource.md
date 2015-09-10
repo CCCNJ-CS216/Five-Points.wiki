@@ -2,7 +2,7 @@
 **owner: Jason Dawson
 ### Responsibilities 
 
-*Creates cares and places them in appropriate LaneSegments
+*Creates cars and places them in appropriate LaneSegments
 
 ### Collaborators
 
