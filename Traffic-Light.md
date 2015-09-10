@@ -8,7 +8,8 @@ owner: Jason / Reno / Nancy
 
 ## Collaborators
 
-*Controller Class
+* Controller Class
+* Lane
 
 ### Principal Attributes
 
