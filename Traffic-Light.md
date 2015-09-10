@@ -17,11 +17,11 @@ owner: Jason / Reno / Nancy
 
 ### Required Methods 
  
- *.toString()
+ * .toString()
 
- *.GetLight() *Returns the status of the light
+ * .getLight() *Returns the status of the light
 
- *.SetLight(int newLight) *Changes the status of the light
+ * .setLight(int newLight) *Changes the status of the light
 
 The future: When we move from a single road to multiple roads intersecting lights will have to account for going in different direction than straight forward.  At that point more variable and/or classes will be used to account for the different lights.
 
