@@ -14,7 +14,7 @@ Owners: Jason / Reno / Nancy
 
 ### Principal Attributes
 
-* Int 1 = Green, Int 2 = YELLOW, Int 3 = RED
+* Int 1 = Green, Int 2 = Yellow, Int 3 = Red
 
 ### Required Methods 
  
