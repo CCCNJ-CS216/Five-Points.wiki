@@ -10,9 +10,9 @@ owner: Jason / Reno / Nancy
 
 ## Collaborators
 
-Principal Attributes
+### Principal Attributes
 
-Required Methods
+### Required Methods
 
     .toString()
     More to come
