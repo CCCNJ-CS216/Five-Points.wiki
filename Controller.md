@@ -11,7 +11,6 @@
 * initiate calls to act() method of each Actor object in List  
 
 ### Collaborators:  
-* Clock: Controllers owns Clock, and passes it to every object's .act() method.
 
 
 ### Principal Attributes:
