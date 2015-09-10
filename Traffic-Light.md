@@ -4,7 +4,8 @@
 owner: Jason / Reno / Nancy
 ## Responsibilities
 
-* Stores the current status of the traffic light. If its green red or yellow. Which light is green, red, or yellow Added by Jason Dawson 9/10/2015
+* Changes color; Red, Yellow or Green.
+* Stores the current status of the traffic light. Added by Jason Dawson 9/10/2015
 
 ## Collaborators
 
