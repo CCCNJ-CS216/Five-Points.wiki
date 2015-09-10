@@ -1,7 +1,7 @@
 # Class
 ## trafficLight
 
-owner: Jason / Reno / Nancy
+Owners: Jason / Reno / Nancy
 ## Responsibilities
 
 * Changes color; Red, Yellow or Green.
@@ -14,7 +14,7 @@ owner: Jason / Reno / Nancy
 
 ### Principal Attributes
 
-* Int 1 = Green, 2 = YELLOW, 3 = RED
+* Int 1 = Green, Int 2 = YELLOW, Int 3 = RED
 
 ### Required Methods 
  
