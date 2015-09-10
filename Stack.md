@@ -1,7 +1,7 @@
 # Class Stack
 
 ## class stack owner:
-Josue Gomez
+* Josue Gomez
 
 ### Collaborators 
 
