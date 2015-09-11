@@ -1,9 +1,5 @@
- Scenario for Skeleton  
-     Owner: Josue G.
+# Scenario for Skeleton  
+     **Owner:** Josue Gomez
 
- Cars will be moving in one direction in a lane.
-The time it takes for each car to reach the intersection will be recorded.
-Total time it takes for a car to travel the distance from the beginning to the end of the lane will be recorded.
-The number of cars on the lane at once will be recorded.
-The rate at which cars are created at the beginning of a lane will be coded.
-A traffic light will be coded which alternates from red to green and vice versa.
+ Cars, three lanes, and a traffic light at an intersection will be created.
+The number of cars in a lane, the rate at which cars appear in a lane, the time it takes for a car to reach the intersection, and the time it takes for it to travel the total distance of the lane will be recorded.
