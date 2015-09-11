@@ -14,3 +14,4 @@ Added by Jason, Nancy, and Reno
 ### Principal Attributes
 
 ### Required Methods
+act() - implements Actor interface -- periodically compute and report stats
