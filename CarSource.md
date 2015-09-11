@@ -14,4 +14,4 @@
 
 ### Required Methods 
 * .toString()
-* .act(int Tick)
+* .act(int Tick) //implements Actor interface
