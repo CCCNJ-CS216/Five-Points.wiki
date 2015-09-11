@@ -13,4 +13,4 @@
 
 ### Required Methods 
 * .toString()
-* ?car in an Actor:  possibly, the Car.act() method decides whether the car gets moved to a different Lane
+* act() -- implements Actor -- decides whether the car gets moved to a different Lane
