@@ -1,6 +1,7 @@
 
 # StatTrack
-### Owned:Nancy, Reno, Jason
+### Owned: 
+Nancy, Reno, Jason
 
 ### Responsibilities
 
