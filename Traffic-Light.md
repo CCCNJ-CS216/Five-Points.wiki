@@ -14,7 +14,7 @@ Owners: Jason / Reno / Nancy
 
 ### Principal Attributes
 
-* Int 1 = Green, Int 2 = Yellow, Int 3 = Red //tells what the current status of the light is.
+* enum color GREEN, RED, YELLOW //tells what the current status of the light is.
 * Int cycleTime; //passed during construction, counts down every tick
 
 ### Required Methods 
