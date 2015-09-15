@@ -4,8 +4,8 @@
 Owners: Jason / Reno / Nancy
 ## Responsibilities
 
-* Changes color; Red, Yellow or Green.
-* Stores the current status of the traffic light. Added by Jason Dawson 9/10/2015
+* Changes color; Red or Green. Could potentially be be yellow but that doesn't matter for now.
+* When constructed is given a timing that determines when it changes color.
 
 ## Collaborators
 
@@ -14,8 +14,8 @@ Owners: Jason / Reno / Nancy
 
 ### Principal Attributes
 
-* Int 1 = Green, Int 2 = Yellow, Int 3 = Red
-* Int cycleTime;
+* Int 1 = Green, Int 2 = Yellow, Int 3 = Red //tells what the current status of the light is.
+* Int cycleTime; //passed during construction, counts down every tick
 
 ### Required Methods 
  
