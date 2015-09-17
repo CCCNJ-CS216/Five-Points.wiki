@@ -1,5 +1,5 @@
 # Class
-## trafficLight
+## TrafficLight
 
 Owners: Jason / Reno / Nancy
 ## Responsibilities
