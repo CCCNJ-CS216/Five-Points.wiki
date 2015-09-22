@@ -11,7 +11,11 @@
 * Lane Segment
 
 ### Principal Attributes 
- int totalCars; // total amount of cars generated for the life of the simulation
+private int totalCars // total amount of cars generated for the life of the simulation
+private Car newCar  //used to make the cars
+private Controller laneFinder  //a reference to the controller. used to find the lanes
+private Route newRoute //gotta make routes for the cars
+
 ### Required Methods 
 * .toString()// returns the totalCars as a string
-* .act(int Tick) //implements Actor interface
+* .act(int Tick) //implements Actor interface. Uses the mod method to generate cars on certin multipules of tick
