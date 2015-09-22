@@ -19,4 +19,4 @@
 ###Required Methods 
       .act()
 
- 
+@Danielle and Brandon. Note From Jason: Because you are not allowed to modify any code outside of the .act() method in TrafficLight please let me know if there is any functionality you need added to the class ex. more variables, setters and getter's, methods ect.  Let me know either in-class, though e-mail jdawson3@student.cccnj.edu, or on the wiki page it's self.
