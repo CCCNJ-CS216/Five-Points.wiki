@@ -18,4 +18,5 @@ private Route newRoute //gotta make routes for the cars
 
 ### Required Methods 
 * .toString()// returns the totalCars as a string
-* .act(int Tick) //implements Actor interface. Uses the mod method to generate cars on certin multipules of tick
+* .act(int Tick) //implements Actor interface. Uses the mod method to generate cars on certain multiples of tick
+* public getTotalCars() //Gives the total amount of cars created during the objects lifetime. for stats.
