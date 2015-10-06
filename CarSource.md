@@ -13,9 +13,13 @@
 
 ### Principal Attributes 
 private int totalCars // total amount of cars generated for the life of the simulation
+
 private Car newCar  //used to make the cars
+
 private Controller controller //a reference to the controller. used to find the lanes might not need to store this
+
 private Route newRoute //gotta make routes for the cars
+
 private ArrayList<Lane> lanes // An arraylist with all of the lanes in the project
 
 ### Required Methods 
