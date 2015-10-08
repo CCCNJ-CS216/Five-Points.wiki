@@ -11,7 +11,7 @@ The number of cars in a lane, the rate at which cars appear in a lane, the time 
 TickManagers keep an internal count of a master "tick",
  * such as one that the controller supplies, and run an action
  
-[* **Car**](google.com)
+* [**Car**](google.com)
 * **Actor**
 * **Node**
 * **Controller**
