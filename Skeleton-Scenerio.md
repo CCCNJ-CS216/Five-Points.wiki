@@ -10,8 +10,8 @@ The number of cars in a lane, the rate at which cars appear in a lane, the time 
 * **TickManager**   
 TickManagers keep an internal count of a master "tick",
  * such as one that the controller supplies, and run an action
- 
 * [**Car**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Car)
+
 * [**CarSource**](https://github.com/CCCNJ-CS216/Five-Points/wiki/CarSource)
 * [**Controller**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Controller)
 * [**Lane**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Lane)
