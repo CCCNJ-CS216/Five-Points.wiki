@@ -1,6 +1,6 @@
 # Skeleton Scenerio 
 **Owner:**
-Josue Gomez
+Josue Gomez, Brandon Hasher
 
 **Description**
  Cars, three lanes, and a traffic light that alternates from red to green at an intersection will be created.
@@ -12,19 +12,20 @@ TickManagers keep an internal count of a master "tick",
  * such as one that the controller supplies, and run an action
  
 * [**Car**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Car)
-* **Actor**
-* **Node**
-* **Controller**
-* **TrafficLight**
+* [**CarSource**](https://github.com/CCCNJ-CS216/Five-Points/wiki/CarSource)
+* [**Controller**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Controller)
+* [**Lane**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Lane)
+* [**Queue**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Queue)
+* [**Stack**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Stack)
+* [**Actor**]()
+* [**Node**]()
+* [**TrafficLight**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Traffic-Light)
+[Core act process](https://github.com/CCCNJ-CS216/Five-Points/wiki/TrafficLite-act%28%29-Process)
 * **Main**
 * **Direction**
 * **Pair**
-* **Lane**
-* **Stack**
-* **CarSource**
 * **Stats**
 * **SimnplePair**
 * **Picky**
-* **Queue**
 * **Route**
 * **LightColors**
