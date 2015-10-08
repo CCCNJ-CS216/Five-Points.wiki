@@ -13,19 +13,35 @@ TickManagers keep an internal count of a master "tick",
 * [**Car**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Car)
 
 * [**CarSource**](https://github.com/CCCNJ-CS216/Five-Points/wiki/CarSource)
+
 * [**Controller**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Controller)
+
 * [**Lane**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Lane)
+
 * [**Queue**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Queue)
+
 * [**Stack**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Stack)
-* [**Actor**]()
-* [**Node**]()
+
+* **Actor**
+
+* **Node**
+
 * [**TrafficLight**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Traffic-Light)
-[Core act process](https://github.com/CCCNJ-CS216/Five-Points/wiki/TrafficLite-act%28%29-Process)
+
+Traffic light has a team for [Core act process](https://github.com/CCCNJ-CS216/Five-Points/wiki/TrafficLite-act%28%29-Process)
+
 * **Main**
+
 * **Direction**
+
 * **Pair**
+
 * **Stats**
+
 * **SimnplePair**
+
 * **Picky**
+
 * **Route**
+
 * **LightColors**
