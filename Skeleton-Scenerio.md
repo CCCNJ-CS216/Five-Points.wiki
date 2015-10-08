@@ -7,8 +7,11 @@ Josue Gomez
 The number of cars in a lane, the rate at which cars appear in a lane, the time it takes for a car to reach the intersection, and the time it takes for it to travel the total distance of a lane will be recorded.
 
 ## Current Classes
-* **TickManager**    
-* **Car**
+* **TickManager**   
+TickManagers keep an internal count of a master "tick",
+ * such as one that the controller supplies, and run an action
+ 
+[* **Car**](google.com)
 * **Actor**
 * **Node**
 * **Controller**
@@ -25,8 +28,3 @@ The number of cars in a lane, the rate at which cars appear in a lane, the time 
 * **Queue**
 * **Route**
 * **LightColors**
-
-Short term goals
-
-
-Long term goals
