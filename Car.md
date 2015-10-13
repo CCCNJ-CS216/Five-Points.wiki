@@ -9,10 +9,12 @@
 
 ### Principal Attributes 
 * Route data structure
-* ?? Constructor method *might* pre-determine routing by lane segments
-* currentLane - the lane that car is in now
-* nextLane - the lane car will be in next.(as determined by route)
+* currentLane - the lane that the car is in now
+* nextLane - the lane the car will enter next (This is determined by the car's route)
 
-### Required Methods 
-* .toString()
-* act() -- implements Actor -- decides whether the car gets moved to a different Lane
+### Methods 
+* constructor -- Initializes the car's data structures.  Needs a route as a parameter.
+* getRoute() -- Returns the car's stored route
+* getNextLane() -- Returns the lane the car will enter next.
+* act() -- implements Actor -- Decides to move the car to the next lane along its route
+* changeLane() -- Moves the car from its current lane to the next lane, then updates current lane and next lane to reflect those changes.
