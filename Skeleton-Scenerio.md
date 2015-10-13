@@ -8,18 +8,24 @@ The number of cars in a lane, the rate at which cars appear in a lane, the time 
 
 ## Current Classes
 * **TickManager**   
+
 Manages the ticks for each actor.
 * [**Car**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Car)
+
 Simulates a car in this project. Each car will know the lane it is currently in and the routes it must traverse during its lifetime. The car also moves itself out of one lane and into the next whenever its act() method is called.
 
 * [**CarSource**](https://github.com/CCCNJ-CS216/Five-Points/wiki/CarSource)
+
 Creates cars, decides on the route they will take, and places them in appropriate Lanes.
 * [**Controller**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Controller)
+
 Kick-off method starts the simulation; controls main "loop"
 * [**Lane**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Lane)
+
 Maintain "list" (possibly a Queue) of Car objects traversing a lane on a segment of a road, going in one direction. 
 
 * [**Queue**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Queue)
+
  Queue will be responsible for keeping a collection of cars that will hold places in lane. 
 
 * [**Stack**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Stack)
