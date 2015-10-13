@@ -31,8 +31,8 @@ Creates cars, decides on the route they will take, and places them in appropriat
 * [**Stack**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Stack)
 
     * The Stack class will have two main operations: push and pop.
-*     These two functions will control the elements that will be added or removed from the list of objects.
-*     The Stack class will also return the number of elements in the collection.
+*These two functions will control the elements that will be added or removed from the list of objects.
+*The Stack class will also return the number of elements in the collection.
 
 * **Actor**
 
@@ -41,8 +41,8 @@ Creates cars, decides on the route they will take, and places them in appropriat
 * [**TrafficLight**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Traffic-Light)
 
 
-*     Changes color; Red or Green. Could potentially be be yellow but that doesn't matter for now.
-*     When constructed is given a timing that determines when it changes color.
+*Changes color; Red or Green. Could potentially be be yellow but that doesn't matter for now.
+*When constructed is given a timing that determines when it changes color.
 
 
 Traffic light has a team for [Core act process](https://github.com/CCCNJ-CS216/Five-Points/wiki/TrafficLite-act%28%29-Process)
