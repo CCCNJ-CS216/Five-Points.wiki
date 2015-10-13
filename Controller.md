@@ -2,23 +2,22 @@
 **Owner:**  Anthony and Nate 
 
 ### Responsibilities:  
-* Kick-off method starts the simulation; controls main "loop"
-
-* Instantiate objects passing appopriate references to constructors as needed for messaging
-* maintain List of all Actors created
-
-* Loop for simulation: (maintain "tick" count)
-* initiate calls to act() method of each Actor object in List  
+* Kick off the entire simulation (.run(long) or .simpleRun())  
+* Adjust the timing of the Actors based on their preferences
+* Access the information of running objects within the simulation 
 
 ### Collaborators:  
-* Every actor in the project is a collaborator.  The controller will instantiate all actors and will update their states every "tick."
+* Everything in the project should be an Actor. TickManager wraps Actors. 
 
 ### Principal Attributes:
-a List of "actors" instantiated  [this List traversed at every "tick" as actorObj.act(tick) ]
+None are public.
 
 ### Methods required
-* .start()
-* .toString()
-* .count()
-* .add()
-* .remove()
+* .run()
+* .simpleRun()
+* .initialize()
+* .addActor()
+* .getManagers(Class)
+* .getActors(Class)
+* .adjustManagers()
+* .removeActor(Actor)
