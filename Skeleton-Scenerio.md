@@ -15,7 +15,7 @@ Simulates a car in this project. Each car will know the lane it is currently in 
 * [**CarSource**](https://github.com/CCCNJ-CS216/Five-Points/wiki/CarSource)
 Creates cars, decides on the route they will take, and places them in appropriate Lanes.
 * [**Controller**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Controller)
-
+Kick-off method starts the simulation; controls main "loop"
 * [**Lane**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Lane)
 
 * [**Queue**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Queue)
