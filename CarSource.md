@@ -12,15 +12,9 @@
 * Route
 
 ### Principal Attributes 
-private int totalCars // total amount of cars generated for the life of the simulation
-
-private Car newCar  //used to make the cars
-
-private Controller controller //a reference to the controller. used to find the lanes might not need to store this
-
-private Route newRoute //gotta make routes for the cars
-
-private ArrayList<Lane> lanes // An arraylist with all of the lanes in the project
+* A reference to the controller
+* A data structure to store references to all of the lanes
+* The total number of cars generated during the simulation
 
 ### Required Methods 
 * .toString()// returns the totalCars as a string
