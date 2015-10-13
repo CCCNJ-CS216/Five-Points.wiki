@@ -24,6 +24,10 @@ Maintain "list" (possibly a Queue) of Car objects traversing a lane on a segment
 
 * [**Stack**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Stack)
 
+    The Stack class will have two main operations: push and pop.
+    These two functions will control the elements that will be added or removed from the list of objects.
+    The Stack class will also return the number of elements in the collection.
+
 * **Actor**
 
 * **Node**
