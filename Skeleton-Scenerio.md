@@ -1,6 +1,6 @@
 # Skeleton Scenerio 
 **Owner:**
-Josue Gomez, Brandon Hasher
+Josue Gomez
 
 **Description**
  Cars, three lanes, and a traffic light that alternates from red to green at an intersection will be created.
