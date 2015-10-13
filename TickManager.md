@@ -1,4 +1,4 @@
-# Car
+# TickManager
 **owner:** Nate and Anthony
 ### Responsibilities 
 Manages the ticks for each actor.
