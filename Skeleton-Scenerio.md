@@ -17,6 +17,7 @@ Creates cars, decides on the route they will take, and places them in appropriat
 * [**Controller**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Controller)
 Kick-off method starts the simulation; controls main "loop"
 * [**Lane**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Lane)
+Maintain "list" (possibly a Queue) of Car objects traversing a lane on a segment of a road, going in one direction. 
 
 * [**Queue**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Queue)
 
