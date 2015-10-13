@@ -37,8 +37,8 @@ The number of cars in a lane, the rate at which cars appear in a lane, the time 
 * [**TrafficLight**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Traffic-Light)
 
 
-* Changes color; Red or Green. Could potentially be be yellow but that doesn't matter for now.
-* When constructed is given a timing that determines when it changes color.
+ * Changes color; Red or Green. Could potentially be be yellow but that doesn't matter for now.
+ * When constructed is given a timing that determines when it changes color.
 
 
 Traffic light has a team for [Core act process](https://github.com/CCCNJ-CS216/Five-Points/wiki/TrafficLite-act%28%29-Process)
