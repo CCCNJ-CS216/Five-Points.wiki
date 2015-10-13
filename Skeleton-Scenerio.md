@@ -20,6 +20,7 @@ Kick-off method starts the simulation; controls main "loop"
 Maintain "list" (possibly a Queue) of Car objects traversing a lane on a segment of a road, going in one direction. 
 
 * [**Queue**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Queue)
+ Queue will be responsible for keeping a collection of cars that will hold places in lane. 
 
 * [**Stack**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Stack)
 
