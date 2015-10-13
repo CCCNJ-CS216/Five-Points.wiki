@@ -30,7 +30,7 @@ Creates cars, decides on the route they will take, and places them in appropriat
 
 * [**Stack**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Stack)
 
-    *The Stack class will have two main operations: push and pop.
+    * The Stack class will have two main operations: push and pop.
 *These two functions will control the elements that will be added or removed from the list of objects.
 *The Stack class will also return the number of elements in the collection.
 
