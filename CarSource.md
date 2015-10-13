@@ -1,8 +1,8 @@
 # CarSource
 **Owner:** Jason Dawson
-### Responsibilities 
 
-*Creates cars, decides on the route they will take, and places them in appropriate Lanes.
+### Responsibilities 
+Creates cars, decides on the route they will take, and places them in appropriate Lanes.
 
 ### Collaborators
 
