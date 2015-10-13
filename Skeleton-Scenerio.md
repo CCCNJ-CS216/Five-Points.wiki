@@ -8,8 +8,7 @@ The number of cars in a lane, the rate at which cars appear in a lane, the time 
 
 ## Current Classes
 * **TickManager**   
-TickManagers keep an internal count of a master "tick",
- * such as one that the controller supplies, and run an action
+Manages the ticks for each actor.
 * [**Car**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Car)
 
 * [**CarSource**](https://github.com/CCCNJ-CS216/Five-Points/wiki/CarSource)
