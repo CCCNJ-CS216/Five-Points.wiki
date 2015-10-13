@@ -13,7 +13,7 @@ Manages the ticks for each actor.
 Simulates a car in this project. Each car will know the lane it is currently in and the routes it must traverse during its lifetime. The car also moves itself out of one lane and into the next whenever its act() method is called.
 
 * [**CarSource**](https://github.com/CCCNJ-CS216/Five-Points/wiki/CarSource)
-
+Creates cars, decides on the route they will take, and places them in appropriate Lanes.
 * [**Controller**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Controller)
 
 * [**Lane**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Lane)
