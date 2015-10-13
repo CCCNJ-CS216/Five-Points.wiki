@@ -15,7 +15,7 @@ This class simulates a car in this project.  Each car will know the lane it is c
 
 ### Methods 
 * constructor -- Initializes the car's data structures.  Needs a route as a parameter.
-* getRoute() -- Returns the car's stored route
-* getNextLane() -- Returns the lane the car will enter next.
-* act() -- implements Actor -- Decides to move the car to the next lane along its route
-* changeLane() -- Moves the car from its current lane to the next lane, then updates current lane and next lane to reflect those changes.
+* getRoute -- Returns the car's stored route
+* getNextLane -- Returns the lane the car will enter next.
+* act -- implements Actor -- Decides to move the car to the next lane along its route
+* changeLane -- Moves the car from its current lane to the next lane, then updates current lane and next lane to reflect those changes.
