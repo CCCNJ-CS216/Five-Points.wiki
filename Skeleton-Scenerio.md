@@ -40,6 +40,11 @@ Maintain "list" (possibly a Queue) of Car objects traversing a lane on a segment
 
 * [**TrafficLight**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Traffic-Light)
 
+
+    Changes color; Red or Green. Could potentially be be yellow but that doesn't matter for now.
+    When constructed is given a timing that determines when it changes color.
+
+
 Traffic light has a team for [Core act process](https://github.com/CCCNJ-CS216/Five-Points/wiki/TrafficLite-act%28%29-Process)
 
 * **Main**
