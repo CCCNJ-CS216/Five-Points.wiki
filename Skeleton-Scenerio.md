@@ -7,7 +7,7 @@ Josue Gomez, Brandon Hasher
 The number of cars in a lane, the rate at which cars appear in a lane, the time it takes for a car to reach the intersection, and the time it takes for it to travel the total distance of a lane will be recorded.
 
 ## Current Classes
-* **TickManager**   
+* [**TickManager**](https://github.com/CCCNJ-CS216/Five-Points/wiki/TickManager)   
  * Manages the ticks for each actor.
 
 * [**Car**](https://github.com/CCCNJ-CS216/Five-Points/wiki/Car)
