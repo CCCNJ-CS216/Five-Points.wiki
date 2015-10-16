@@ -1,6 +1,8 @@
 ![Five Points](https://u.teknik.io/Cewk1M.png)
 
-Welcome to the five points wiki.
+Welcome to the five points wiki. For much more up-to-date information,
+
+# [Please visit the Javadoc](http://www.natepi.com/five-points.html)
 
 ## Developer Links
 
